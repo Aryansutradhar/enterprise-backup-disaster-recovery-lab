@@ -52,7 +52,6 @@ Two VMs were created in VirtualBox. Each has a NAT adapter for package downloads
 ![Adapter 2](screenshots/d1-network-adapter2.png)
 
 Note: VirtualBox displays "Ubuntu 25.04" because that was the OS type selected when creating the VM. The installed version is Ubuntu Server 26.04.1 LTS.
-Then click Commit changes.
 
 ### 2. Backup storage
 
