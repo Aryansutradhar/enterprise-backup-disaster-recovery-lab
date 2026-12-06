@@ -51,6 +51,9 @@ Two VMs were created in VirtualBox. Each has a NAT adapter for package downloads
 ![VMs](screenshots/d1-vms-created.png)
 ![Adapter 2](screenshots/d1-network-adapter2.png)
 
+Note: VirtualBox displays "Ubuntu 25.04" because that was the OS type selected when creating the VM. The installed version is Ubuntu Server 26.04.1 LTS.
+Then click Commit changes.
+
 ### 2. Backup storage
 
 A dedicated 60 GB virtual disk was formatted as ext4 and mounted at `/backups`. It was added to `/etc/fstab` by UUID so it survives reboots. Keeping backups on a separate disk from the OS is standard practice.
